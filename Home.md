@@ -5,11 +5,11 @@ Welcome to the official documentation for the D€ lexer. The lexer, short for l
 ## Token Categories
 
 D€'s tokens are categorized into several types for ease of understanding and processing. These categories include tokens for data, identifiers, keywords, and operations. Below is a detailed list of each category and the tokens it includes.
-Data Tokens
 
-### Data tokens represent literal values in D€. 
+### Data Tokens
 
-They include:
+Data tokens represent literal values in D€. They include:
+
     INTEGER (e.g., 123, 0, -456)
     FLOAT (e.g., 123.45, -0.67)
     STRING (e.g., "hello", 'world')
