@@ -60,6 +60,19 @@ Operation tokens represent various operations that can be performed on data.
         OR (||)
         NOT (!)
 
+### Delimiter Tokens
+
+Delimiter tokens are used to separate, organize, and structure code. They include:
+
+    LEFT_PARENTHESIS (() and RIGHT_PARENTHESIS ())
+    LEFT_CURLY_BRACE ({) and RIGHT_CURLY_BRACE (})
+    LEFT_SQUARE_BRACKET ([) and RIGHT_SQUARE_BRACKET (])
+    COMMA (,)
+    SEMICOLON (;)
+    COLON (:)
+    DOT (.)
+    RIGHT_ARROW (->) and LEFT_ARROW(<-)
+
 ## Lexer Behavior
 
 The D€ lexer processes the input source code character by character, identifying the token types listed above. When the lexer encounters whitespace, comments, or any other non-meaningful characters, it skips over them, focusing solely on the meaningful tokens that form the syntax of D€.
