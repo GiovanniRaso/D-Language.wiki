@@ -43,22 +43,22 @@ Operation tokens represent various operations that can be performed on data.
     Assignment Operations
         ASSIGN (=)
     Arithmetic Operations
-        PLUS (+)
-        MINUS (-)
-        MULTIPLY (*)
-        DIVIDE (/)
-        MODULUS (%)
+        PLUS (add)
+        MINUS (sub)
+        MULTIPLY (mult)
+        DIVIDE (div)
+        MODULUS (mod)
     Comparison Operations
-        EQUAL (==)
-        NOT_EQUAL (!=)
-        GREATER_THAN (>)
-        LESS_THAN (<)
-        GREATER_THAN_OR_EQUAL (>=)
-        LESS_THAN_OR_EQUAL (<=)
+        EQUAL (eq)
+        NOT_EQUAL (ne)
+        GREATER_THAN (gt)
+        LESS_THAN (lt)
+        GREATER_THAN_OR_EQUAL (gte)
+        LESS_THAN_OR_EQUAL (lte)
     Logical Operations
-        AND (&&)
-        OR (||)
-        NOT (!)
+        AND (and)
+        OR (or)
+        NOT (not)
 
 ### Delimiter Tokens
 
