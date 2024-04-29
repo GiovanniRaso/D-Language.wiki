@@ -49,12 +49,12 @@ Operation tokens represent various operations that can be performed on data.
         DIVIDE (div)
         MODULUS (mod)
     Comparison Operations
-        EQUAL (eq)
-        NOT_EQUAL (ne)
-        GREATER_THAN (gt)
-        LESS_THAN (lt)
-        GREATER_THAN_OR_EQUAL (gte)
-        LESS_THAN_OR_EQUAL (lte)
+        EQUAL (==)
+        NOT_EQUAL (!=)
+        GREATER_THAN (>)
+        LESS_THAN (<)
+        GREATER_THAN_OR_EQUAL (>=)
+        LESS_THAN_OR_EQUAL (<=)
     Logical Operations
         AND (and)
         OR (or)
